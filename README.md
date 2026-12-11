@@ -1,20 +1,20 @@
-Nibedita Mallik | Personal Portfolio
+##Nibedita Mallik | Personal Portfolio
 
 Welcome to my personal portfolio repository!
 
-About Me
+##About Me
 
 I am Nibedita Mallik, an aspiring software developer and a CSE student at Metropolitan University,Bateshwar,Sylhet, Bangladesh.
 
 I am passionate about programming, web development, and learning new technologies.
 
-Education
+##Education
 
 - B.Sc. in Computer Science & Engineering – Metropolitan University,Bateshwar,Sylhet,Bangladesh
 - HSC – Sylhet Commerce College, Sylhet (2022)
 - SSC – Jahir-Tahir Memorial High School, Sylhet (2020)
 
-Skills
+##Skills
 
 - C Programming
 - C++ Programming
@@ -24,13 +24,13 @@ Skills
 - Microsoft Word
 - Microsoft Excel
 
-Projects
+##Projects
 
-University Management System (UMS)
+##University Management System (UMS)
 
 A web-based application designed to manage university-related information, academic activities, examinations, events, and student information.
 
-Technologies Used:
+##Technologies Used:
 
 - HTML
 - CSS
@@ -38,17 +38,17 @@ Technologies Used:
 - PHP
 - MySQL
 
-Technologies Used in This Portfolio
+##Technologies Used in This Portfolio
 
 - HTML
 - CSS
 - JavaScript
 
-Contact
+##Contact
 
 - Email: nibeditamallik2004@gmail.com
 - Location: Sylhet, Bangladesh
 
----
+
 
 © 2026 Nibedita Mallik. All Rights Reserved.
